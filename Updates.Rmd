@@ -18,8 +18,6 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ![](nletter/Dec26news.jpeg){width=100%} 
 
-<a href="/updates/July Update.pdf" target="_blank">Newsletter August 2026.</a>
-
 <a href="/updates/June Update.pdf" target="_blank">June 2026 Update</a>
 
 <a href="/updates/April Update.pdf" target="_blank">April 2026 Update</a>
