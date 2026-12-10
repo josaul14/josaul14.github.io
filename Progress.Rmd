@@ -7,16 +7,19 @@ knitr::opts_chunk$set(echo = TRUE)
 ```
 
 
-## Wave 3 Progress
+## Wave 3 is now complete
 
-* Families who have completed both questionnaires: **131**
+We have collected data from **148** families and completed **60** interviews with caregivers about their experiences as an extra optional part of our Wave 3 data collection. 
 
-* Families who have sent us all videos: **129**
+The prize draw winner for the last draw of Wave 3 has been notified.
 
-The prize draw winner for March/April has been notified.
 
-The next draw will be on **17th August.**
+## Wave 4 Progress
 
-We have started interviewing caregivers about their experiences as an extra optional part of our Wave 3 data collection. 
+* Families who have completed all three questionnaires: **5**
 
-* Interviews so far:  **30**
+* Families who have sent us all videos: **3**
+
+The next draw will be on **31st January.**
+
+

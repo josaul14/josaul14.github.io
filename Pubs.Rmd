@@ -7,6 +7,18 @@ knitr::opts_chunk$set(echo = TRUE)
 ```
 
 
+### "His sibling doesn't really understand why he is in his own world": Parent-reported sibling relationship quality, child-level predictors, and parent wellbeing in families of minimally verbal children
+
+Link to the full paper [here](https://www.sciencedirect.com/science/article/pii/S0891422226002337?via%3Dihub)
+
+#### Article summary:
+
+[coming soon]
+
+#### Video explanation:
+
+[coming soon]
+
 ### Do Child Communicative Abilities Predict Subjective Wellbeing and Satisfaction With Family Life in Caregivers of Minimally Verbal Children?
 
 Link to the full paper [here](https://link.springer.com/article/10.1007/s10803-026-07351-y)

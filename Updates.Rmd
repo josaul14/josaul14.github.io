@@ -8,13 +8,17 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Participant newsletters
 
+<a href="/nletter/Aug26news.pdf" target="_blank">Newsletter August 2026.</a>
+
 <a href="/nletter/Aug25news.pdf" target="_blank">Newsletter August 2025.</a>
 
 <a href="/nletter/Oct24news.pdf" target="_blank">Newsletter October 2024.</a>
 
 ## Updates
 
-![](updates/July Update.jpg){width=100%} 
+![](nletter/Dec26news.jpeg){width=100%} 
+
+<a href="/updates/July Update.pdf" target="_blank">Newsletter August 2026.</a>
 
 <a href="/updates/June Update.pdf" target="_blank">June 2026 Update</a>
 
