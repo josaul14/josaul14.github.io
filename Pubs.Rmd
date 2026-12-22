@@ -13,11 +13,11 @@ Link to the full paper [here](https://www.sciencedirect.com/science/article/pii/
 
 #### Article summary:
 
-[coming soon]
+![](images/Sibling lay summary.png){width=100%}
 
 #### Video explanation:
 
-[coming soon]
+![](videos/Sibling video.mp4){width=100%}
 
 ### Do Child Communicative Abilities Predict Subjective Wellbeing and Satisfaction With Family Life in Caregivers of Minimally Verbal Children?
 
@@ -25,13 +25,12 @@ Link to the full paper [here](https://link.springer.com/article/10.1007/s10803-0
 
 #### Article summary:
 
-![](images/Wellbeing Lay Summary Graphic.png){width=100%}
-<br>
+<a href="/images/Lay Summary Wellbeing.pdf" target="_blank">Wellbeing paper summary</a>
+
 
 #### Video explanation:
 
-![](videos/Wellbeing paper.mp4){width=100%}
-
+<a href="/videos/Wellbeing paper.mp4" target="_blank">Wellbeing paper video</a>
 
 ### Sub-groups of spoken language and broader communication skills in a large heterogenous cohort of minimally verbal school-age children: evidence of discrepant profiles
 
